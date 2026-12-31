@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Tektur:wght@500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <title>Churn Prediction | Jayalakshmi Yenamala</title>
+    <meta content="Jayalakshmi Yenamala" name="author" />
+    <meta
+      content="Finds the customers most at risk of leaving, and what the prediction is based on."
+      name="description"
+    />
+    <meta
+      content="Churn Prediction | Jayalakshmi Yenamala"
+      property="og:title"
+    />
+    <meta
+      content="Finds the customers most at risk of leaving, and what the prediction is based on."
+      property="og:description"
+    />
+    <meta content="website" property="og:type" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link
+      crossorigin="anonymous"
+      href="https://fonts.gstatic.com"
+      rel="preconnect"
+    />
+    <link href="assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="sticky top-3 z-40">
+      <a
+        class="sr-only rounded-md bg-primary p-3 text-primary-foreground focus:not-sr-only focus:absolute"
+        href="#content"
+        >Skip to content</a
+      >
+      <div
+        class="shell glass flex h-14 items-center justify-between rounded-xl pl-4 pr-2"
+      >
+        <a
+          class="flex items-center gap-2.5 font-display font-semibold sm:text-lg"
+          href="index.html"
+          ><img alt="" class="size-7" src="assets/favicon.svg" />Jayalakshmi
+          Yenamala</a
+        >
+        <div class="flex items-center gap-1">
+          <nav aria-label="Main" class="hidden md:flex" id="main-nav">
+            <a
+              aria-current="page"
+              class="rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground text-primary"
+              href="projects.html"
+              >Projects</a
+            ><a
+              class="rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+              href="about.html"
+              >About</a
+            ><a
+              class="rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+              href="blog.html"
+              >Blog</a
+            ><a
+              class="rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+              href="contact.html"
+              >Contact</a
+            >
+          </nav>
+          <button
+            aria-controls="main-nav"
+            aria-expanded="false"
+            aria-label="Menu"
+            class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground px-4 py-2 h-11 md:h-10 md:hidden"
+            id="menu-button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-menu md:hidden"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewbox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path d="M4 5h16"></path>
+              <path d="M4 12h16"></path>
+              <path d="M4 19h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="min-h-[70vh]" id="content">
+      <article class="shell pt-16 md:pt-24">
+        <div class="arrive grid items-end gap-6 lg:grid-cols-2">
+          <h1 class="text-5xl font-semibold leading-none md:text-7xl">
+            Churn Prediction
+          </h1>
+          <p class="max-w-lg text-xl leading-relaxed">
+            Finds the customers most at risk of leaving, and what the prediction
+            is based on.
+          </p>
+        </div>
+        <img
+          alt="A row of dark glass slabs with one glowing green"
+          class="arrive mt-12 h-[55vw] max-h-[38rem] w-full rounded-2xl border object-cover"
+          fetchpriority="high"
+          src="assets/relay.jpg"
+        />
+        <div class="grid gap-12 py-16 lg:grid-cols-[1fr_2fr]">
+          <div>
+            <p class="mb-8 text-muted-foreground">October 2025 to April 2026</p>
+            <h2 class="text-xl font-semibold">Built with</h2>
+            <ul class="mt-4 space-y-2 font-mono text-sm text-muted-foreground">
+              <li>Python</li>
+              <li>pandas</li>
+              <li>NumPy</li>
+              <li>scikit-learn</li>
+              <li>Matplotlib</li>
+              <li>Jupyter</li>
+            </ul>
+          </div>
+          <div class="max-w-2xl space-y-12 text-lg leading-relaxed">
+            <section>
+              <h2 class="mb-4 text-3xl font-semibold">What it does</h2>
+              <p>
+                A supervised learning workflow that identifies customers at risk
+                of churn and summarises the factors associated with each
+                prediction.
+              </p>
+            </section>
+            <section>
+              <h2 class="mb-4 text-3xl font-semibold">How it works</h2>
+              <ul class="space-y-5">
+                <li>
+                  Profile, account and usage data is cleaned of missing values,
+                  duplicates and inconsistent categories.
+                </li>
+                <li>
+                  Behavioural features go through reproducible pipelines, with
+                  training and test data kept apart.
+                </li>
+                <li>
+                  Logistic regression, decision tree and ensemble models are
+                  trained and compared.
+                </li>
+                <li>
+                  Charts show churn patterns, important features and the cases
+                  the model gets wrong.
+                </li>
+              </ul>
+            </section>
+            <section class="glass rounded-2xl p-7">
+              <h2 class="mb-3 text-2xl font-semibold">How I tested it</h2>
+              <p>
+                I assessed precision, recall, F1-score, confusion matrices and
+                threshold choices, and reviewed class imbalance and data
+                leakage.
+              </p>
+            </section>
+          </div>
+        </div>
+        <a
+          class="block border-t py-10 text-muted-foreground hover:text-primary"
+          href="project-support-faq-assistant.html"
+          >Next project<span
+            class="mt-1 block font-display text-4xl font-semibold text-foreground"
+            >Support FAQ Assistant</span
+          ></a
+        >
+      </article>
+    </main>
+    <footer class="mt-28 border-t">
+      <div
+        class="shell flex flex-wrap items-center justify-between gap-x-8 gap-y-4 py-8 text-sm text-muted-foreground"
+      >
+        <p>Jayalakshmi Yenamala, Bengaluru, India</p>
+        <nav aria-label="Footer" class="flex flex-wrap gap-x-6">
+          <a
+            aria-current="page"
+            class="py-2 hover:text-foreground active"
+            href="projects.html"
+            >Projects</a
+          ><a class="py-2 hover:text-foreground" href="about.html">About</a
+          ><a class="py-2 hover:text-foreground" href="blog.html">Blog</a
+          ><a class="py-2 hover:text-foreground" href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

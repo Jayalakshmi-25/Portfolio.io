@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Tektur:wght@500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <title>How accuracy hides churn | Jayalakshmi Yenamala</title>
+    <meta content="Jayalakshmi Yenamala" name="author" />
+    <meta
+      content="A model can be right 95% of the time and never find a single customer who leaves."
+      name="description"
+    />
+    <meta
+      content="How accuracy hides churn | Jayalakshmi Yenamala"
+      property="og:title"
+    />
+    <meta
+      content="A model can be right 95% of the time and never find a single customer who leaves."
+      property="og:description"
+    />
+    <meta content="article" property="og:type" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link
+      crossorigin="anonymous"
+      href="https://fonts.gstatic.com"
+      rel="preconnect"
+    />
+    <link href="assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="sticky top-3 z-40">
+      <a
+        class="sr-only rounded-md bg-primary p-3 text-primary-foreground focus:not-sr-only focus:absolute"
+        href="#content"
+        >Skip to content</a
+      >
+      <div
+        class="shell glass flex h-14 items-center justify-between rounded-xl pl-4 pr-2"
+      >
+        <a
+          class="flex items-center gap-2.5 font-display font-semibold sm:text-lg"
+          href="index.html"
+          ><img alt="" class="size-7" src="assets/favicon.svg" />Jayalakshmi
+          Yenamala</a
+        >
+        <div class="flex items-center gap-1">
+          <nav aria-label="Main" class="hidden md:flex" id="main-nav">
+            <a
+              class="rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+              href="projects.html"
+              >Projects</a
+            ><a
+              class="rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+              href="about.html"
+              >About</a
+            ><a
+              aria-current="page"
+              class="rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground text-primary"
+              href="blog.html"
+              >Blog</a
+            ><a
+              class="rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+              href="contact.html"
+              >Contact</a
+            >
+          </nav>
+          <button
+            aria-controls="main-nav"
+            aria-expanded="false"
+            aria-label="Menu"
+            class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium cursor-pointer transition-colors focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 hover:bg-accent hover:text-accent-foreground px-4 py-2 h-11 md:h-10 md:hidden"
+            id="menu-button"
+          >
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-menu md:hidden"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewbox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path d="M4 5h16"></path>
+              <path d="M4 12h16"></path>
+              <path d="M4 19h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="min-h-[70vh]" id="content">
+      <article class="shell pt-16 md:pt-24">
+        <div class="arrive mx-auto max-w-2xl">
+          <h1 class="text-4xl font-semibold leading-tight md:text-6xl">
+            How accuracy hides churn
+          </h1>
+          <p class="mt-5 text-lg text-muted-foreground">
+            A model can be right 95% of the time and never find a single
+            customer who leaves.
+          </p>
+          <div class="mt-12 space-y-9 text-lg leading-[1.75]">
+            <section>
+              <p>
+                Suppose 5 in every 100 customers leave. A model that predicts
+                “stays” for everyone is 95% accurate. It is also useless,
+                because the five people you wanted to find are the ones it
+                misses.
+              </p>
+            </section>
+            <section>
+              <h2 class="mb-3 text-2xl font-semibold">
+                Ask two questions instead
+              </h2>
+              <p>
+                Recall asks how many of the leaving customers you caught.
+                Precision asks how many of the customers you flagged were really
+                leaving. Improving one often costs you some of the other.
+              </p>
+            </section>
+            <section>
+              <h2 class="mb-3 text-2xl font-semibold">
+                The threshold is a business choice
+              </h2>
+              <p>
+                If contacting a customer is cheap, accept more false alarms and
+                catch more people. If each contact involves an expensive
+                discount, be stricter. The default of 0.5 knows nothing about
+                either cost.
+              </p>
+            </section>
+            <section>
+              <h2 class="mb-3 text-2xl font-semibold">
+                Be suspicious of great scores
+              </h2>
+              <p>
+                A surprisingly good result often means leakage. A field such as
+                “cancellation reason” only exists after someone has left, so the
+                model is reading the answer.
+              </p>
+            </section>
+          </div>
+          <a
+            aria-current="page"
+            class="mt-14 inline-block py-2 text-primary underline underline-offset-4 active"
+            href="blog.html"
+            >All articles</a
+          >
+        </div>
+      </article>
+    </main>
+    <footer class="mt-28 border-t">
+      <div
+        class="shell flex flex-wrap items-center justify-between gap-x-8 gap-y-4 py-8 text-sm text-muted-foreground"
+      >
+        <p>Jayalakshmi Yenamala, Bengaluru, India</p>
+        <nav aria-label="Footer" class="flex flex-wrap gap-x-6">
+          <a class="py-2 hover:text-foreground" href="projects.html">Projects</a
+          ><a class="py-2 hover:text-foreground" href="about.html">About</a
+          ><a
+            aria-current="page"
+            class="py-2 hover:text-foreground active"
+            href="blog.html"
+            >Blog</a
+          ><a class="py-2 hover:text-foreground" href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
